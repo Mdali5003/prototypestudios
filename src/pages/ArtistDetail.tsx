@@ -350,6 +350,69 @@ const artists: Record<string, Artist> = {
       { id: 6, src: "/marco-carola/marco-carola-21.mp4", title: "MARCO CAROLA 6", link: "https://player.mediadelivery.net/play/626251/017f9072-25c8-441d-b8ab-d65eb3f9aa53" },
     ],
   },
+  "stryv": {
+    name: "STRYV",
+    subtitle: "BE BEACH DUBAI",
+    clips: [
+      { id: 1, src: "/stryv/stryv-4.mp4", title: "STRYV 1", link: "https://player.mediadelivery.net/play/626251/ff365030-8360-4ef8-9e5b-36a1f181074a" },
+      { id: 2, src: "/stryv/stryv-5.mp4", title: "STRYV 2", link: "https://player.mediadelivery.net/play/626251/5cf59231-327a-4d8f-92bc-78cca7796d5a" },
+      { id: 3, src: "/stryv/stryv-6.mp4", title: "STRYV 3", link: "https://player.mediadelivery.net/play/626251/3a9694a5-2e52-4ffe-bf6d-b74c135b304a" },
+      { id: 4, src: "/stryv/stryv-7.mp4", title: "STRYV 4", link: "https://player.mediadelivery.net/play/626251/7b4b4aa3-8f3b-436b-bf04-2f32ef8649c0" },
+      { id: 5, src: "/stryv/stryv-8.mp4", title: "STRYV 5", link: "https://player.mediadelivery.net/play/626251/a3f351c6-2e75-4bd8-8c31-3e95c4d88078" },
+      { id: 6, src: "/stryv/stryv-11.mp4", title: "STRYV 6", link: "https://player.mediadelivery.net/play/626251/93347423-e6e8-4836-8709-0f06ecbb5f43" },
+    ],
+  },
+  "joseph-capriati": {
+    name: "JOSEPH CAPRIATI",
+    subtitle: "F1 WEEKEND, ABU DHABI",
+    clips: [
+      { id: 1, src: "/joseph-capriati/joseph-capriati-2.mp4", title: "JOSEPH CAPRIATI 1", link: "https://player.mediadelivery.net/play/626251/97f8db6f-3150-461e-9420-b86ad4e28a7b" },
+      { id: 2, src: "/joseph-capriati/joseph-capriati-3.mp4", title: "JOSEPH CAPRIATI 2", link: "https://player.mediadelivery.net/play/626251/0beb1d8a-d894-49d2-9e8b-d30e2a70f399" },
+      { id: 3, src: "/joseph-capriati/joseph-capriati-8.mp4", title: "JOSEPH CAPRIATI 3", link: "https://player.mediadelivery.net/play/626251/4a43b3b3-062c-4c89-ad7e-b14bdf97f84b" },
+      { id: 4, src: "/joseph-capriati/joseph-capriati-9.mp4", title: "JOSEPH CAPRIATI 4", link: "https://player.mediadelivery.net/play/626251/5c2d115a-6859-4a07-8af3-0ff49ac590fe" },
+      { id: 5, src: "/joseph-capriati/joseph-capriati-10.mp4", title: "JOSEPH CAPRIATI 5", link: "https://player.mediadelivery.net/play/626251/a2ab50ea-e00a-49ad-9c3c-f9989da420bb" },
+      { id: 6, src: "/joseph-capriati/joseph-capriati-11.mp4", title: "JOSEPH CAPRIATI 6", link: "https://player.mediadelivery.net/play/626251/93575269-3edd-40ba-a4de-745b5646066c" },
+    ],
+  },
+  "emmanuel-jal": {
+    name: "EMMANUEL JAL",
+    subtitle: "LYLO, CANARY CLUB DUBAI",
+    clips: [
+      { id: 1, src: "/emmanuel-jal/emmanuel-jal-6.mp4", title: "EMMANUEL JAL 1", link: "https://player.mediadelivery.net/play/626251/687f73ae-e41a-4efd-94b6-7e032bb4f765" },
+      { id: 2, src: "/emmanuel-jal/emmanuel-jal-8.mp4", title: "EMMANUEL JAL 2", link: "https://player.mediadelivery.net/play/626251/9da85d26-7f18-4710-a8fc-c208f1871e72" },
+      { id: 3, src: "/emmanuel-jal/emmanuel-jal-10.mp4", title: "EMMANUEL JAL 3", link: "https://player.mediadelivery.net/play/626251/1933037b-2e9e-44b5-9cae-ed1e6ba0f210" },
+      { id: 4, src: "/emmanuel-jal/emmanuel-jal-11.mp4", title: "EMMANUEL JAL 4", link: "https://player.mediadelivery.net/play/626251/7f45a7a3-2325-4a9c-8f9d-b1e33b473e23" },
+      { id: 5, src: "/emmanuel-jal/emmanuel-jal-12.mp4", title: "EMMANUEL JAL 5", link: "https://player.mediadelivery.net/play/626251/dccda476-4617-439e-9f96-da590d861449" },
+      { id: 6, src: "/emmanuel-jal/emmanuel-jal-13.mp4", title: "EMMANUEL JAL 6", link: "https://player.mediadelivery.net/play/626251/33484028-124f-4a21-83f7-98decda9bb66" },
+      { id: 7, src: "/emmanuel-jal/emmanuel-jal-14.mp4", title: "EMMANUEL JAL 7", link: "https://player.mediadelivery.net/play/626251/b7d21ac8-0a2d-44f4-8be5-67661143d378" },
+    ],
+  },
+  "alex-wann": {
+    name: "ALEX WANN",
+    subtitle: "BOHEMIA BY FIVE DUBAI",
+    clips: [
+      { id: 1, src: "/alex-wann/alex-wann-2.mp4", title: "ALEX WANN 1", link: "https://player.mediadelivery.net/play/626251/b247f898-5e58-464d-9b08-65cd215e8ca7" },
+      { id: 2, src: "/alex-wann/alex-wann-3.mp4", title: "ALEX WANN 2", link: "https://player.mediadelivery.net/play/626251/97e6f819-1bff-43c7-a7f5-137b38c10c83" },
+      { id: 3, src: "/alex-wann/alex-wann-4.mp4", title: "ALEX WANN 3", link: "https://player.mediadelivery.net/play/626251/cdd55c77-9540-4044-8bb8-a6a4f1fe6dc7" },
+      { id: 4, src: "/alex-wann/alex-wann-5.mp4", title: "ALEX WANN 4", link: "https://player.mediadelivery.net/play/626251/b4971ad8-ca5e-4975-96e7-0f45211c77af" },
+      { id: 5, src: "/alex-wann/alex-wann-6.mp4", title: "ALEX WANN 5", link: "https://player.mediadelivery.net/play/626251/e2b73d1b-f78b-4f1e-871c-c8aa6e530580" },
+      { id: 6, src: "/alex-wann/alex-wann-7.mp4", title: "ALEX WANN 6", link: "https://player.mediadelivery.net/play/626251/a5a60033-bb02-4237-b503-c80677ebfd3c" },
+      { id: 7, src: "/alex-wann/alex-wann-8.mp4", title: "ALEX WANN 7", link: "https://player.mediadelivery.net/play/626251/03274cc6-3c72-4fe8-9100-54f15ea5babd" },
+      { id: 8, src: "/alex-wann/alex-wann-9.mp4", title: "ALEX WANN 8", link: "https://player.mediadelivery.net/play/626251/c36301af-e3e7-4495-8102-0402bd394ad8" },
+    ],
+  },
+  "sona": {
+    name: "SONA",
+    subtitle: "BOHEMIA BY FIVE DUBAI",
+    clips: [
+      { id: 1, src: "/sona/sona-1.mp4", title: "SONA 1", link: "https://player.mediadelivery.net/play/626251/7125bfc4-a361-41a5-84b2-07b1c4477cc9" },
+      { id: 2, src: "/sona/sona-2.mp4", title: "SONA 2", link: "https://player.mediadelivery.net/play/626251/2f9a7af1-6cf1-468b-a27f-ab091b654198" },
+      { id: 3, src: "/sona/sona-3.mp4", title: "SONA 3", link: "https://player.mediadelivery.net/play/626251/6b872828-8db7-454c-a9d2-40147fbb9ca3" },
+      { id: 4, src: "/sona/sona-4.mp4", title: "SONA 4", link: "https://player.mediadelivery.net/play/626251/9aed5f2e-2a75-4780-9721-9e1db422f8b3" },
+      { id: 5, src: "/sona/sona-5.mp4", title: "SONA 5", link: "https://player.mediadelivery.net/play/626251/d27847bb-d249-449c-968e-fd4f96fbc131" },
+      { id: 6, src: "/sona/sona-6.mp4", title: "SONA 6", link: "https://player.mediadelivery.net/play/626251/20eb9ad3-6e2f-4a8c-a08e-c8ff237a37a3" },
+    ],
+  },
 };
 
 const ArtistDetail = () => {
