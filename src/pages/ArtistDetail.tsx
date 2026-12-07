@@ -338,6 +338,18 @@ const artists: Record<string, Artist> = {
       { id: 6, src: "/mark-kinchen/mark-kinchen-7.mp4", title: "MARK KINCHEN 6", link: "https://player.mediadelivery.net/play/626251/d223ce7a-f01d-4cd8-9565-133865f3ac29" },
     ],
   },
+  "marco-carola": {
+    name: "MARCO CAROLA",
+    subtitle: "PACHA ICONS DUBAI",
+    clips: [
+      { id: 1, src: "/marco-carola/marco-carola-4.mp4", title: "MARCO CAROLA 1", link: "https://player.mediadelivery.net/play/626251/95950e4a-a03d-4068-95f2-bd4310618d82" },
+      { id: 2, src: "/marco-carola/marco-carola-8.mp4", title: "MARCO CAROLA 2", link: "https://player.mediadelivery.net/play/626251/c3b01a10-7004-4c61-b2f7-c3d61b599fe4" },
+      { id: 3, src: "/marco-carola/marco-carola-16.mp4", title: "MARCO CAROLA 3", link: "https://player.mediadelivery.net/play/626251/b39861e3-23b3-453c-9a03-9ba223d2b24c" },
+      { id: 4, src: "/marco-carola/marco-carola-19.mp4", title: "MARCO CAROLA 4", link: "https://player.mediadelivery.net/play/626251/7fe69b1a-6a67-4f8f-85ab-88106d959318" },
+      { id: 5, src: "/marco-carola/marco-carola-20.mp4", title: "MARCO CAROLA 5", link: "https://player.mediadelivery.net/play/626251/9bdf3b20-c62c-428e-b23d-c0b58646c3a5" },
+      { id: 6, src: "/marco-carola/marco-carola-21.mp4", title: "MARCO CAROLA 6", link: "https://player.mediadelivery.net/play/626251/017f9072-25c8-441d-b8ab-d65eb3f9aa53" },
+    ],
+  },
 };
 
 const ArtistDetail = () => {

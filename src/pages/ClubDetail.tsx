@@ -120,6 +120,12 @@ const clubs: Record<string, Club> = {
       { id: 12, src: "/anotr/anotr-7.mp4", title: "ANOTR 4", link: "https://player.mediadelivery.net/play/626251/6a44229d-7439-49b9-97f8-e57d485221ca" },
       { id: 13, src: "/anotr/anotr-11.mp4", title: "ANOTR 5", link: "https://player.mediadelivery.net/play/626251/d68d6a46-5cdb-4b30-b747-a58f05f56f4e" },
       { id: 14, src: "/anotr/anotr-13.mp4", title: "ANOTR 6", link: "https://player.mediadelivery.net/play/626251/e9a97e73-f962-4c1b-85ed-0bc99ad56c70" },
+      { id: 15, src: "/marco-carola/marco-carola-4.mp4", title: "MARCO CAROLA 1", link: "https://player.mediadelivery.net/play/626251/95950e4a-a03d-4068-95f2-bd4310618d82" },
+      { id: 16, src: "/marco-carola/marco-carola-8.mp4", title: "MARCO CAROLA 2", link: "https://player.mediadelivery.net/play/626251/c3b01a10-7004-4c61-b2f7-c3d61b599fe4" },
+      { id: 17, src: "/marco-carola/marco-carola-16.mp4", title: "MARCO CAROLA 3", link: "https://player.mediadelivery.net/play/626251/b39861e3-23b3-453c-9a03-9ba223d2b24c" },
+      { id: 18, src: "/marco-carola/marco-carola-19.mp4", title: "MARCO CAROLA 4", link: "https://player.mediadelivery.net/play/626251/7fe69b1a-6a67-4f8f-85ab-88106d959318" },
+      { id: 19, src: "/marco-carola/marco-carola-20.mp4", title: "MARCO CAROLA 5", link: "https://player.mediadelivery.net/play/626251/9bdf3b20-c62c-428e-b23d-c0b58646c3a5" },
+      { id: 20, src: "/marco-carola/marco-carola-21.mp4", title: "MARCO CAROLA 6", link: "https://player.mediadelivery.net/play/626251/017f9072-25c8-441d-b8ab-d65eb3f9aa53" },
     ],
   },
   "bohemia-by-five-dubai": {

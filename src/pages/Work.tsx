@@ -14,6 +14,7 @@ const artists: Card[] = [
   { slug: "mahmut-orhan", name: "MAHMUT ORHAN", subtitle: "CENTRAL ASIA TOUR", photo: "/artists/mahmut-orhan.jpg" },
   { slug: "amelie-lens", name: "AMELIE LENS", subtitle: "SOHO GARDEN HIVE", photo: "/artists/amelie-lens.jpg" },
   { slug: "carl-cox", name: "CARL COX", subtitle: "PACHA ICONS DUBAI", photo: "/artists/carl-cox.jpg" },
+  { slug: "marco-carola", name: "MARCO CAROLA", subtitle: "PACHA ICONS DUBAI", photo: "/artists/marco-carola.jpg" },
   { slug: "robin-schulz", name: "ROBIN SCHULZ", subtitle: "BOHEMIA BY FIVE DUBAI", photo: "/artists/robin-schulz.jpg" },
   { slug: "lost-frequencies", name: "LOST FREQUENCIES", subtitle: "BOHEMIA BY FIVE DUBAI", photo: "/artists/lost-frequencies.jpg" },
   { slug: "i-hate-models", name: "I HATE MODELS", subtitle: "SOHO GARDEN HIVE", photo: "/artists/i-hate-models.jpg" },
