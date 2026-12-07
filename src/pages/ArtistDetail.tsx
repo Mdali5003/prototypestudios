@@ -326,6 +326,18 @@ const artists: Record<string, Artist> = {
       { id: 6, src: "/adamport/adamport-17.mp4", title: "ADAM PORT 6", link: "https://player.mediadelivery.net/play/626251/1edf040f-9e61-40af-b17f-ba0787e986ed" },
     ],
   },
+  "mark-kinchen": {
+    name: "MARK KINCHEN",
+    subtitle: "BOHEMIA BY FIVE DUBAI",
+    clips: [
+      { id: 1, src: "/mark-kinchen/mark-kinchen-2.mp4", title: "MARK KINCHEN 1", link: "https://player.mediadelivery.net/play/626251/79f88507-2746-49d4-8adc-298da677c1c1" },
+      { id: 2, src: "/mark-kinchen/mark-kinchen-3.mp4", title: "MARK KINCHEN 2", link: "https://player.mediadelivery.net/play/626251/c6a6d711-fd34-46bd-9b84-1ca348e0dce6" },
+      { id: 3, src: "/mark-kinchen/mark-kinchen-4.mp4", title: "MARK KINCHEN 3", link: "https://player.mediadelivery.net/play/626251/e874d226-1b71-4190-8b51-c7e858c1a6c0" },
+      { id: 4, src: "/mark-kinchen/mark-kinchen-5.mp4", title: "MARK KINCHEN 4", link: "https://player.mediadelivery.net/play/626251/9434f262-cdaf-4ab6-955d-7fefe9f64d02" },
+      { id: 5, src: "/mark-kinchen/mark-kinchen-6.mp4", title: "MARK KINCHEN 5", link: "https://player.mediadelivery.net/play/626251/f1350da3-6cf7-413b-99bd-70995319e8d3" },
+      { id: 6, src: "/mark-kinchen/mark-kinchen-7.mp4", title: "MARK KINCHEN 6", link: "https://player.mediadelivery.net/play/626251/d223ce7a-f01d-4cd8-9565-133865f3ac29" },
+    ],
+  },
 };
 
 const ArtistDetail = () => {

@@ -164,6 +164,12 @@ const clubs: Record<string, Club> = {
       { id: 36, src: "/jonas-blue/jonas-blue-13.mp4", title: "JONAS BLUE 4", link: "https://player.mediadelivery.net/play/626251/d668122c-9039-43fe-94de-1f672f2e109c" },
       { id: 37, src: "/jonas-blue/jonas-blue-14.mp4", title: "JONAS BLUE 5", link: "https://player.mediadelivery.net/play/626251/d101a0ae-1e0f-471f-a347-1d8cc3965753" },
       { id: 38, src: "/jonas-blue/jonas-blue-22.mp4", title: "JONAS BLUE 6", link: "https://player.mediadelivery.net/play/626251/2b2f94e4-dc7d-4606-9e34-88118e0fe33d" },
+      { id: 39, src: "/mark-kinchen/mark-kinchen-2.mp4", title: "MARK KINCHEN 1", link: "https://player.mediadelivery.net/play/626251/79f88507-2746-49d4-8adc-298da677c1c1" },
+      { id: 40, src: "/mark-kinchen/mark-kinchen-3.mp4", title: "MARK KINCHEN 2", link: "https://player.mediadelivery.net/play/626251/c6a6d711-fd34-46bd-9b84-1ca348e0dce6" },
+      { id: 41, src: "/mark-kinchen/mark-kinchen-4.mp4", title: "MARK KINCHEN 3", link: "https://player.mediadelivery.net/play/626251/e874d226-1b71-4190-8b51-c7e858c1a6c0" },
+      { id: 42, src: "/mark-kinchen/mark-kinchen-5.mp4", title: "MARK KINCHEN 4", link: "https://player.mediadelivery.net/play/626251/9434f262-cdaf-4ab6-955d-7fefe9f64d02" },
+      { id: 43, src: "/mark-kinchen/mark-kinchen-6.mp4", title: "MARK KINCHEN 5", link: "https://player.mediadelivery.net/play/626251/f1350da3-6cf7-413b-99bd-70995319e8d3" },
+      { id: 44, src: "/mark-kinchen/mark-kinchen-7.mp4", title: "MARK KINCHEN 6", link: "https://player.mediadelivery.net/play/626251/d223ce7a-f01d-4cd8-9565-133865f3ac29" },
     ],
   },
 };

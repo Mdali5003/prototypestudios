@@ -22,6 +22,7 @@ const artists: Card[] = [
   { slug: "adamport", name: "ADAM PORT", subtitle: "", photo: "/artists/adamport.jpg" },
   { slug: "anotr", name: "ANOTR", subtitle: "", photo: "/artists/anotr.jpg" },
   { slug: "jonas-blue", name: "JONAS BLUE", subtitle: "BOHEMIA BY FIVE DUBAI", photo: "/artists/jonas-blue.jpg" },
+  { slug: "mark-kinchen", name: "MARK KINCHEN", subtitle: "BOHEMIA BY FIVE DUBAI", photo: "/artists/mark-kinchen.jpg" },
   { slug: "francis-mercier", name: "FRANCIS MERCIER", subtitle: "SAVAYA BALI", photo: "/artists/francis-mercier.jpg" },
   { slug: "itschyll", name: "ITSCHYLL", subtitle: "&FRIENDS FESTIVAL, MANILA", photo: "/artists/itschyll.jpg" },
   { slug: "themba", name: "THEMBA", subtitle: "", photo: "/artists/themba.jpg" },
