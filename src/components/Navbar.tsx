@@ -56,7 +56,7 @@ const Navbar = () => {
 
           {/* Instagram (desktop, right) */}
           <a
-            href="https://www.instagram.com/theprototype_media/"
+            href="https://www.instagram.com/prototypemedia.co/"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="Prototype Media on Instagram"
@@ -100,7 +100,7 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="https://www.instagram.com/theprototype_media/"
+            href="https://www.instagram.com/prototypemedia.co/"
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => setMobileOpen(false)}
