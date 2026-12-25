@@ -413,6 +413,71 @@ const artists: Record<string, Artist> = {
       { id: 6, src: "/sona/sona-6.mp4", title: "SONA 6", link: "https://player.mediadelivery.net/play/626251/20eb9ad3-6e2f-4a8c-a08e-c8ff237a37a3" },
     ],
   },
+  "liva-k": {
+    name: "LIVA K",
+    subtitle: "NAMMOS DUBAI",
+    clips: [
+      { id: 1, src: "/liva-k/liva-k-4.mp4", title: "LIVA K 1", link: "https://player.mediadelivery.net/play/626251/70dba991-335f-4242-ae95-0e8799ed6e74" },
+      { id: 2, src: "/liva-k/liva-k-5.mp4", title: "LIVA K 2", link: "https://player.mediadelivery.net/play/626251/cfa72aad-ff63-4f1e-810c-4d5732fbcd62" },
+      { id: 3, src: "/liva-k/liva-k-6.mp4", title: "LIVA K 3", link: "https://player.mediadelivery.net/play/626251/3076365a-b01c-4c3f-adb7-e2598a1b5266" },
+      { id: 4, src: "/liva-k/liva-k-7.mp4", title: "LIVA K 4", link: "https://player.mediadelivery.net/play/626251/c4339de5-4ee7-4169-bf16-464a05b4c97a" },
+      { id: 5, src: "/liva-k/liva-k-12.mp4", title: "LIVA K 5", link: "https://player.mediadelivery.net/play/626251/6ca97bad-2f5c-411a-8134-3b7773e1ffa3" },
+      { id: 6, src: "/liva-k/liva-k-15.mp4", title: "LIVA K 6", link: "https://player.mediadelivery.net/play/626251/e5740d48-41df-42da-8f81-93577fd0aaa3" },
+      { id: 7, src: "/liva-k/liva-k-16.mp4", title: "LIVA K 7", link: "https://player.mediadelivery.net/play/626251/9665e2c8-0536-4523-b9cb-d3e665399e65" },
+    ],
+  },
+  "and-me": {
+    name: "&ME",
+    subtitle: "DUBAI",
+    clips: [
+      { id: 1, src: "/and-me/and-me-3.mp4", title: "&ME 1", link: "https://player.mediadelivery.net/play/626251/c3424bf6-8a10-407f-ba80-cef50f9115dd" },
+      { id: 2, src: "/and-me/and-me-5.mp4", title: "&ME 2", link: "https://player.mediadelivery.net/play/626251/0c4315d1-7bd5-4596-b16b-4d7a022a45af" },
+      { id: 3, src: "/and-me/and-me-6.mp4", title: "&ME 3", link: "https://player.mediadelivery.net/play/626251/4ac6c872-c967-4c69-84d8-8c68a5258d85" },
+      { id: 4, src: "/and-me/and-me-8.mp4", title: "&ME 4", link: "https://player.mediadelivery.net/play/626251/eeb4d50a-c3da-43eb-b5c3-0088844b800b" },
+      { id: 5, src: "/and-me/and-me-10.mp4", title: "&ME 5", link: "https://player.mediadelivery.net/play/626251/3cd8af89-404e-4a63-ba45-02c1cae3b34b" },
+      { id: 6, src: "/and-me/and-me-11.mp4", title: "&ME 6", link: "https://player.mediadelivery.net/play/626251/1d9e68fa-cdc9-4c2b-9d79-850fb87c7117" },
+      { id: 7, src: "/and-me/and-me-12.mp4", title: "&ME 7", link: "https://player.mediadelivery.net/play/626251/266c893d-75ad-4c2a-bcd0-a8c204a48c96" },
+      { id: 8, src: "/and-me/and-me-13.mp4", title: "&ME 8", link: "https://player.mediadelivery.net/play/626251/97cb5a04-1de3-43b0-b436-0936eb3d6493" },
+    ],
+  },
+  "miguelle-and-tons": {
+    name: "MIGUELLE & TONS",
+    subtitle: "BOHEMIA BY FIVE DUBAI",
+    clips: [
+      { id: 1, src: "/miguelle-and-tons/miguelle-and-tons-8.mp4", title: "MIGUELLE & TONS 1", link: "https://player.mediadelivery.net/play/626251/0c73f062-790f-4202-8b01-81327fbb5d29" },
+      { id: 2, src: "/miguelle-and-tons/miguelle-and-tons-9.mp4", title: "MIGUELLE & TONS 2", link: "https://player.mediadelivery.net/play/626251/df0e4c2e-f11c-4c69-b942-8c27b420508c" },
+      { id: 3, src: "/miguelle-and-tons/miguelle-and-tons-10.mp4", title: "MIGUELLE & TONS 3", link: "https://player.mediadelivery.net/play/626251/c1013ec5-ec32-45d2-8aff-cb286594c899" },
+      { id: 4, src: "/miguelle-and-tons/miguelle-and-tons-12.mp4", title: "MIGUELLE & TONS 4", link: "https://player.mediadelivery.net/play/626251/229bee2c-4b12-4a4c-9a19-d6b21553d7c8" },
+      { id: 5, src: "/miguelle-and-tons/miguelle-and-tons-13.mp4", title: "MIGUELLE & TONS 5", link: "https://player.mediadelivery.net/play/626251/4d68ec4a-b3e4-4f13-8ffb-94a48316e3fb" },
+      { id: 6, src: "/miguelle-and-tons/miguelle-and-tons-14.mp4", title: "MIGUELLE & TONS 6", link: "https://player.mediadelivery.net/play/626251/a94a82fc-3771-4eec-bf4b-a9bf524fe166" },
+    ],
+  },
+  "baset": {
+    name: "BASET",
+    subtitle: "SOHO GARDEN HIVE",
+    clips: [
+      { id: 1, src: "/baset/baset-12.mp4", title: "BASET 1", link: "https://player.mediadelivery.net/play/626251/0f7cb355-df95-47c5-87cf-41faccc34e8b" },
+      { id: 2, src: "/baset/baset-13.mp4", title: "BASET 2", link: "https://player.mediadelivery.net/play/626251/2f12e855-2c30-4b58-b969-d5ae51204bca" },
+      { id: 3, src: "/baset/baset-14.mp4", title: "BASET 3", link: "https://player.mediadelivery.net/play/626251/eca3eb2a-2add-46c8-b18d-72e501aa8b88" },
+      { id: 4, src: "/baset/baset-15.mp4", title: "BASET 4", link: "https://player.mediadelivery.net/play/626251/87d0fd56-45fc-4705-81c7-bd79ff1e0746" },
+      { id: 5, src: "/baset/baset-16.mp4", title: "BASET 5", link: "https://player.mediadelivery.net/play/626251/78734378-221f-4bb9-bf4c-925e4089d757" },
+      { id: 6, src: "/baset/baset-17.mp4", title: "BASET 6", link: "https://player.mediadelivery.net/play/626251/360682ac-117a-451c-b5a3-1a83eff5b24f" },
+    ],
+  },
+  "mtrnm": {
+    name: "MTRNM",
+    subtitle: "MONKEY BAR DUBAI",
+    clips: [
+      { id: 1, src: "/mtrnm/mtrnm-4.mp4", title: "MTRNM 1", link: "https://player.mediadelivery.net/play/626251/c43be2e2-485c-4294-a8a3-b92fa0713539" },
+      { id: 2, src: "/mtrnm/mtrnm-6.mp4", title: "MTRNM 2", link: "https://player.mediadelivery.net/play/626251/1090cea1-8fec-4e3f-a3c6-d2f306ee7894" },
+      { id: 3, src: "/mtrnm/mtrnm-9.mp4", title: "MTRNM 3", link: "https://player.mediadelivery.net/play/626251/10b0cc55-04c9-429f-b040-531186699c14" },
+      { id: 4, src: "/mtrnm/mtrnm-10.mp4", title: "MTRNM 4", link: "https://player.mediadelivery.net/play/626251/fc22c7f9-e6a0-4eef-869d-15ea2bb66712" },
+      { id: 5, src: "/mtrnm/mtrnm-13.mp4", title: "MTRNM 5", link: "https://player.mediadelivery.net/play/626251/b2e6ac3a-b9da-4a3f-96c5-b672ab8986a8" },
+      { id: 6, src: "/mtrnm/mtrnm-15.mp4", title: "MTRNM 6", link: "https://player.mediadelivery.net/play/626251/45836558-ad95-4694-bdec-7140cef4ac7d" },
+      { id: 7, src: "/mtrnm/mtrnm-16.mp4", title: "MTRNM 7", link: "https://player.mediadelivery.net/play/626251/c39e9dab-9b6c-4af3-a24d-e74c59b10ef9" },
+      { id: 8, src: "/mtrnm/mtrnm-17.mp4", title: "MTRNM 8", link: "https://player.mediadelivery.net/play/626251/077cd6c7-4c3f-4ab4-9619-bf1209c8cb13" },
+    ],
+  },
 };
 
 const ArtistDetail = () => {

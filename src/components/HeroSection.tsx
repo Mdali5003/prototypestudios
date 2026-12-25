@@ -28,6 +28,9 @@ const setRecording = [
   { src: "/themba/themba-15.mp4", link: `${BUNNY}/43f3295f-c1e3-45a0-b44c-8fad3f586d75` },
   { src: "/themba/themba-11.mp4", link: `${BUNNY}/5b75a496-7c7b-4b3b-a8bf-e2ba7ec95557` },
   { src: "/adamport/adamport-2.mp4", link: `${BUNNY}/34750023-7f4f-478e-9ae7-7c266d3f64d8` },
+  { src: "/and-me/and-me-3.mp4", link: `${BUNNY}/c3424bf6-8a10-407f-ba80-cef50f9115dd` },
+  { src: "/liva-k/liva-k-4.mp4", link: `${BUNNY}/70dba991-335f-4242-ae95-0e8799ed6e74` },
+  { src: "/baset/baset-12.mp4", link: `${BUNNY}/0f7cb355-df95-47c5-87cf-41faccc34e8b` },
 ].map((item) => ({ ...item, type: "video" as const }));
 
 const shortForm = [
@@ -56,6 +59,9 @@ const shortForm = [
   { src: "/anotr/anotr-13.mp4", link: `${BUNNY}/e9a97e73-f962-4c1b-85ed-0bc99ad56c70` },
   { src: "/anotr/anotr-1.mp4", link: `${BUNNY}/c12540eb-2183-464d-8ac8-751e288b7690` },
   { src: "/adamport/adamport-16.mp4", link: `${BUNNY}/bc2575fc-f811-4b08-8d7b-6eca8bd5e484` },
+  { src: "/and-me/and-me-5.mp4", link: `${BUNNY}/0c4315d1-7bd5-4596-b16b-4d7a022a45af` },
+  { src: "/mtrnm/mtrnm-4.mp4", link: `${BUNNY}/c43be2e2-485c-4294-a8a3-b92fa0713539` },
+  { src: "/miguelle-and-tons/miguelle-and-tons-8.mp4", link: `${BUNNY}/0c73f062-790f-4202-8b01-81327fbb5d29` },
 ].map((item) => ({ ...item, type: "video" as const }));
 
 const photos = [
