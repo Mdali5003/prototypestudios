@@ -20,7 +20,7 @@ interface Artist {
 const artists: Record<string, Artist> = {
   "mahmut-orhan": {
     name: "MAHMUT ORHAN",
-    subtitle: "CENTRAL ASIA TOUR",
+    subtitle: "",
     clips: [
       { id: 15, src: "/mahmutorhan/mahmutorhan-jordan-7.mp4", title: "MAHMUT ORHAN JORDAN 1", link: "https://player.mediadelivery.net/play/626251/9483837e-53fd-4be1-847e-799bc99db4bb" },
       { id: 16, src: "/mahmutorhan/mahmutorhan-jordan-8.mp4", title: "MAHMUT ORHAN JORDAN 2", link: "https://player.mediadelivery.net/play/626251/89e6df6c-0bbd-4ac1-af1b-52683f5d8b6a" },
